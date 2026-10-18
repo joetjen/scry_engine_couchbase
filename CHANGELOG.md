@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - Initial release: `Scry.Engine.Couchbase` -- a real `Scry.Core.EngineBehaviour` implementation over Couchbase, via `req` rather than a dedicated client. Replaces `scry_document`'s own in-memory reference implementation (`Scry.Document.Executor`) with genuine bucket/scope/collection-and-N1QL-backed `DEEP`/`PARENT`/`SIBLINGS`/`ANCESTORS` execution against a *third* real document store, after `scry_engine_mongodb_driver`/`scry_engine_couchdb` -- and `scry_reldoc`'s own long-deferred storage adapter, closing the last item named but not yet shipped.
